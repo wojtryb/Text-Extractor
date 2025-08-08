@@ -18,6 +18,3 @@ The application was tested with **Python 3.8.5** and **OpenCV 4.2.0**. Newer ver
 - **multiple threshold** method can be used when low contrast letters are not aquired at the beginning of the alghoritm. The image is being thresholded multiple times and the letters from various iterations can form one output. Duplicates of the same letters are being removed.   
 
 ![example image 4](./inputImages/4.jpg)
-
-## Licence:
-The project is part of a engineering thesis. Please don't sell or redistribute. Use for educational purposes only.
